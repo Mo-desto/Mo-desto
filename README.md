@@ -1,43 +1,55 @@
-# 🚀 Mo-desto.github.io
+# 👋 Hola, soy Modesto Titirico
 
-Repositorio principal del sitio web personal y proyectos digitales de **Mo-desto**.
+### 💻 Estudiante de Ingenieria Informatica| Dev, Frontend | Dev, Backend | Digital Projects
 
----
-
-## 📖 Descripción
-
-Este repositorio contiene los archivos, recursos y estructura base para el despliegue del sitio web utilizando plataformas como:
-
-* 🌐 GitHub Pages
-* ☁️ Cloudflare Pages
-* 🔗 Dominio personalizado
+Bienvenido a mi perfil de GitHub.
+Aquí desarrollo proyectos web, sitios personalizados y soluciones digitales enfocadas en rendimiento, diseño moderno y escalabilidad.
 
 ---
 
-## 🛠️ Tecnologías utilizadas
+## 🚀 Tecnologías principales
 
 * 🌍 HTML5
 * 🎨 CSS3
 * ⚡ JavaScript
-
----
-
-## 🎯 Propósito del proyecto
-
-* 💼 Presencia web profesional
-* 💻 Desarrollo frontend
-* 🧩 Proyectos personales
-* 📈 Expansión de marca digital
-
----
-
-## 🚢 Deploy
-
-El sitio puede ser implementado mediante:
-
-* 🐙 GitHub Pages
 * ☁️ Cloudflare Pages
-* 🌍 Dominio personalizado
+* 🐙 GitHub
+* 🔗 DNS & Deploy Management
+
+---
+
+## 🛠️ Enfoque
+
+* Desarrollo de sitios web modernos
+* Landing pages
+* Catálogos digitales
+* Branding online
+* Optimización visual y rendimiento
+
+---
+
+## 📂 Proyectos destacados
+
+* 🌐 Sitios web personalizados
+* 🖥️ Implementaciones en Cloudflare
+* 📈 Expansión de marcas digitales
+* 🧩 Desarrollo frontend escalable
+
+---
+
+## 🎯 Objetivo
+
+Construir experiencias digitales sólidas, profesionales y preparadas para crecer.
+
+---
+
+## 📫 Contacto
+
+* GitHub: [@Mo-desto](https://github.com/Mo-desto)
+
+---
+
+### ⚡ Siempre construyendo, optimizando y expandiendo.
 
 ---
 
