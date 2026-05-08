@@ -1,16 +1,48 @@
-## Hi there 👋
+# 🚀 Mo-desto.github.io
 
-<!--
-**Mo-desto/Mo-desto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Repositorio principal del sitio web personal y proyectos digitales de **Mo-desto**.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📖 Descripción
+
+Este repositorio contiene los archivos, recursos y estructura base para el despliegue del sitio web utilizando plataformas como:
+
+* 🌐 GitHub Pages
+* ☁️ Cloudflare Pages
+* 🔗 Dominio personalizado
+
+---
+
+## 🛠️ Tecnologías utilizadas
+
+* 🌍 HTML5
+* 🎨 CSS3
+* ⚡ JavaScript
+
+---
+
+## 🎯 Propósito del proyecto
+
+* 💼 Presencia web profesional
+* 💻 Desarrollo frontend
+* 🧩 Proyectos personales
+* 📈 Expansión de marca digital
+
+---
+
+## 🚢 Deploy
+
+El sitio puede ser implementado mediante:
+
+* 🐙 GitHub Pages
+* ☁️ Cloudflare Pages
+* 🌍 Dominio personalizado
+
+---
+
+## 👤 Autor
+
+### **Mo-desto**
+
+Desarrollando identidad digital, diseño web y proyectos escalables.
