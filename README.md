@@ -1,7 +1,6 @@
 # 👋 Hola, soy Modesto Titirico
 
-### 💻 Estudiante de Ingenieria Informatica| Dev, Frontend | Dev, Backend | Digital Projects
-
+### 💻 Estudiante de Ingenieria Informatica
 Bienvenido a mi perfil de GitHub.
 Aquí desarrollo proyectos web, sitios personalizados y soluciones digitales enfocadas en rendimiento, diseño moderno y escalabilidad.
 
